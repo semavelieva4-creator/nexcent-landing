@@ -1,4 +1,4 @@
-﻿@use "../abstracts/variables" as *;
+@use "../abstracts/variables" as *;
 @use "../abstracts/mixins" as *;
 
 // ==========================================================
@@ -46,15 +46,17 @@
   &__dots {
     display: flex;
     justify-content: center;
-    gap: 8px;
+    gap: 0;
     margin-top: 40px;
   }
 
   &__dot {
-    width: 10px;
-    height: 10px;
-    padding: 0;
+    // визуально точка 10px, зона нажатия 26px (padding + background-clip)
+    width: 26px;
+    height: 26px;
+    padding: 8px;
     background-color: #d9d9d9;
+    background-clip: content-box;
     border-radius: 50%;
     transition: background-color $transition-base, transform $transition-base;
 
@@ -64,7 +66,6 @@
 
     &--active {
       background-color: $color-primary;
-      transform: scale(1.1);
     }
   }
 

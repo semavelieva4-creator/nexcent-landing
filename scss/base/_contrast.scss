@@ -1,0 +1,33 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Повышенная контрастность по запросу системы
+//  (macOS/Windows «Увеличить контрастность», Chrome флаг forced-colors)
+//  Брендовый зелёный #4caf4f даёт 2.78:1 с белым — ниже WCAG AA для
+//  мелкого текста, поэтому в режиме повышенного контраста берём тёмный.
+// ==========================================================
+
+@media (prefers-contrast: more) {
+  .btn--primary {
+    background-color: #2f7d33;
+
+    &:hover {
+      background-color: #276a2a;
+    }
+  }
+
+  .hero__title-accent,
+  .stats__title-accent,
+  .testimonial__author,
+  .testimonial__link,
+  .post-card__link,
+  .header__link--active {
+    color: #2f7d33;
+  }
+
+  .footer__link,
+  .footer__copyright {
+    opacity: 1;
+  }
+}

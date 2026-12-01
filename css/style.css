@@ -113,7 +113,7 @@ p {
   z-index: 999;
   padding: 12px 20px;
   color: #ffffff;
-  background-color: #4caf4f;
+  background-color: #263238;
   border-radius: 6px;
   transition: top 0.25s ease;
 }
@@ -121,6 +121,26 @@ p {
   top: 16px;
 }
 
+@media (prefers-contrast: more) {
+  .btn--primary {
+    background-color: #2f7d33;
+  }
+  .btn--primary:hover {
+    background-color: #276a2a;
+  }
+  .hero__title-accent,
+  .stats__title-accent,
+  .testimonial__author,
+  .testimonial__link,
+  .post-card__link,
+  .header__link--active {
+    color: #2f7d33;
+  }
+  .footer__link,
+  .footer__copyright {
+    opacity: 1;
+  }
+}
 .container {
   width: 100%;
   max-width: 1200px;
@@ -160,6 +180,8 @@ p {
   gap: 40px;
 }
 .header__link {
+  display: inline-block;
+  padding-block: 8px;
   font-size: 16px;
   color: #4d4d4d;
   transition: color 0.25s ease;
@@ -289,6 +311,7 @@ p {
 }
 .footer__link {
   display: inline-block;
+  padding-block: 5px;
   font-size: 14px;
   opacity: 0.8;
   transition: opacity 0.25s ease;
@@ -297,7 +320,7 @@ p {
   opacity: 1;
 }
 .footer__list li + li {
-  margin-top: 12px;
+  margin-top: 4px;
 }
 .footer__form {
   display: flex;
@@ -517,14 +540,15 @@ p {
 .hero__dots {
   display: flex;
   justify-content: center;
-  gap: 8px;
+  gap: 0;
   margin-top: 40px;
 }
 .hero__dot {
-  width: 10px;
-  height: 10px;
-  padding: 0;
+  width: 26px;
+  height: 26px;
+  padding: 8px;
   background-color: #d9d9d9;
+  background-clip: content-box;
   border-radius: 50%;
   transition: background-color 0.25s ease, transform 0.25s ease;
 }
@@ -533,7 +557,6 @@ p {
 }
 .hero__dot--active {
   background-color: #4caf4f;
-  transform: scale(1.1);
 }
 @media (max-width: 992px) {
   .hero {
@@ -797,7 +820,7 @@ p {
 .testimonial__company {
   margin-top: 2px;
   font-size: 14px;
-  color: #89939e;
+  color: #717171;
 }
 .testimonial__footer {
   display: flex;

@@ -36,6 +36,8 @@
   }
 
   &__link {
+    display: inline-block;
+    padding-block: 8px;
     font-size: $fs-body;
     color: #4d4d4d;
     transition: color $transition-base;
