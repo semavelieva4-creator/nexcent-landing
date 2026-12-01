@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Контейнер
+// ==========================================================
+
+.container {
+  width: 100%;
+  max-width: $container-width + $container-padding * 2;
+  padding-inline: $container-padding;
+  margin-inline: auto;
+
+  @include media-down($bp-md) {
+    padding-inline: 16px;
+  }
+}

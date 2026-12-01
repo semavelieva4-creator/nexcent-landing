@@ -1,0 +1,41 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Иконки (inline-спрайт)
+// ==========================================================
+
+.card__icon svg {
+  width: 32px;
+  height: 32px;
+  color: $color-primary;
+}
+
+.stats__icon {
+  color: $color-primary;
+}
+
+.stats__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.clients__logo,
+.testimonial__logo {
+  color: #8d99a6;
+  transition: color $transition-base;
+
+  &:hover {
+    color: $color-dark;
+  }
+}
+
+.testimonial__link svg,
+.post-card__link svg {
+  width: 16px;
+  height: 16px;
+}
+
+.footer__social svg {
+  color: $color-white;
+}

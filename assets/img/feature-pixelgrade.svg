@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-labelledby="pixelTitle">
+  <title id="pixelTitle">Специалист у карточки с показателями</title>
+
+  <ellipse cx="240" cy="372" rx="170" ry="10" fill="#E7EDF2"/>
+
+  <!-- большая карточка -->
+  <rect x="96" y="72" width="200" height="220" rx="12" fill="#FFFFFF" stroke="#E7EDF2"/>
+  <rect x="116" y="94" width="70" height="10" rx="5" fill="#4CAF4F"/>
+  <circle cx="266" cy="99" r="16" fill="#C8E6C9"/>
+  <path d="M259 99l5 5 9-10" stroke="#4CAF4F" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- строки списка -->
+  <rect x="116" y="128" width="160" height="32" rx="6" fill="#F5F7FA"/>
+  <circle cx="132" cy="144" r="6" fill="#4CAF4F"/>
+  <rect x="146" y="138" width="80" height="8" rx="4" fill="#C8D2DA"/>
+
+  <rect x="116" y="168" width="160" height="32" rx="6" fill="#F5F7FA"/>
+  <circle cx="132" cy="184" r="6" fill="#C8E6C9"/>
+  <rect x="146" y="178" width="96" height="8" rx="4" fill="#C8D2DA"/>
+
+  <rect x="116" y="208" width="160" height="32" rx="6" fill="#F5F7FA"/>
+  <circle cx="132" cy="224" r="6" fill="#4CAF4F"/>
+  <rect x="146" y="218" width="64" height="8" rx="4" fill="#C8D2DA"/>
+
+  <rect x="116" y="252" width="88" height="26" rx="6" fill="#4CAF4F"/>
+
+  <!-- человек -->
+  <circle cx="356" cy="132" r="17" fill="#263238"/>
+  <path d="M330 196c0-19 11-32 26-32s26 13 26 32v58h-52z" fill="#C8E6C9"/>
+  <path d="M330 196c0-19 11-32 26-32v90h-26z" fill="#4CAF4F"/>
+  <rect x="336" y="254" width="15" height="72" rx="7" fill="#263238"/>
+  <rect x="360" y="254" width="15" height="72" rx="7" fill="#263238"/>
+
+  <!-- планшет в руках -->
+  <g transform="rotate(12 322 210)">
+    <rect x="292" y="178" width="60" height="42" rx="5" fill="#263238"/>
+    <rect x="298" y="184" width="48" height="30" rx="3" fill="#FFFFFF"/>
+    <rect x="304" y="190" width="26" height="6" rx="3" fill="#4CAF4F"/>
+    <rect x="304" y="200" width="34" height="6" rx="3" fill="#C8D2DA"/>
+  </g>
+
+  <!-- плавающая метка -->
+  <rect x="318" y="60" width="96" height="34" rx="8" fill="#FFFFFF" stroke="#E0E0E0"/>
+  <rect x="330" y="73" width="52" height="8" rx="4" fill="#4CAF4F"/>
+</svg>

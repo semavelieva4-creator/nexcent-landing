@@ -1,0 +1,49 @@
+﻿@use "variables" as *;
+
+// ==========================================================
+//  РњРёРєСЃРёРЅС‹
+// ==========================================================
+
+/// РњРµРґРёР°Р·Р°РїСЂРѕСЃ В«РґРѕВ» СѓРєР°Р·Р°РЅРЅРѕР№ С€РёСЂРёРЅС‹
+@mixin media-down($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+/// РњРµРґРёР°Р·Р°РїСЂРѕСЃ В«РѕС‚В» СѓРєР°Р·Р°РЅРЅРѕР№ С€РёСЂРёРЅС‹
+@mixin media-up($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+/// Р¤Р»РµРєСЃ-С†РµРЅС‚СЂРёСЂРѕРІР°РЅРёРµ СЃРѕРґРµСЂР¶РёРјРѕРіРѕ
+@mixin flex-center($direction: row) {
+  display: flex;
+  flex-direction: $direction;
+  align-items: center;
+  justify-content: center;
+}
+
+/// Р’РµСЂС‚РёРєР°Р»СЊРЅС‹Рµ РѕС‚СЃС‚СѓРїС‹ СЃРµРєС†РёРё
+@mixin section-space($top: 80px, $bottom: 80px) {
+  padding-top: $top;
+  padding-bottom: $bottom;
+}
+
+/// Р—Р°РіРѕР»РѕРІРѕРє СЃРµРєС†РёРё
+@mixin heading($size: $fs-h2, $weight: 600) {
+  margin: 0;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: 1.2;
+  color: $color-dark;
+}
+
+/// РўРµРєСЃС‚, РєРѕС‚РѕСЂС‹Р№ РѕР±СЂРµР·Р°РµС‚СЃСЏ РјРЅРѕРіРѕС‚РѕС‡РёРµРј
+@mixin truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}

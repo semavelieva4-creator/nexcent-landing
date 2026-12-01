@@ -1,0 +1,38 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Призыв к действию
+// ==========================================================
+
+.cta {
+  @include section-space(64px, 96px);
+  text-align: center;
+
+  &__title {
+    max-width: 1000px;
+    margin-inline: auto;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: $color-dark;
+  }
+
+  &__actions {
+    margin-top: 32px;
+  }
+
+  @include media-down($bp-lg) {
+    &__title {
+      font-size: 32px;
+    }
+  }
+
+  @include media-down($bp-sm) {
+    @include section-space(48px, 64px);
+
+    &__title {
+      font-size: 26px;
+    }
+  }
+}

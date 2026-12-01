@@ -1,0 +1,15 @@
+# Зависимости
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Служебное
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Карты стилей (собираются локально)
+css/*.css.map

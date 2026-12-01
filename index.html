@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexcent — Lessons and insights from 8 years</title>
+  <meta name="description" content="Nexcent — membership management software for organisations, associations and clubs. Lessons and insights from 8 years of community building.">
+  <meta property="og:title" content="Nexcent — Lessons and insights from 8 years">
+  <meta property="og:description" content="Membership management software for organisations, associations and clubs.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter-400-0.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Иконочный спрайт: символы переиспользуются через <use href="#id"> -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="logo-mark" viewBox="0 0 35 24">
+      <path d="M17.5 1C9.6 1 3.2 6 1 12c2.2 6 8.6 11 16.5 11S31.8 18 34 12C31.8 6 25.4 1 17.5 1z" fill="#4CAF4F"/>
+      <path d="M12.5 12.2l3.6 3.6 6.6-7.6" fill="none" stroke="#fff" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-membership" viewBox="0 0 32 32">
+      <circle cx="12" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="22" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M4 24c0-4 3.6-6 8-6s8 2 8 6" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round"/>
+      <path d="M20 24c0-3 2.4-4.5 5-4.5 2 0 3 1 3 2.5" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-association" viewBox="0 0 32 32">
+      <path d="M5 27h22M8 27V12l8-6 8 6v15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linejoin="round"/>
+      <path d="M13 27v-7h6v7M13 13h6M12 17h8" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-clubs" viewBox="0 0 32 32">
+      <circle cx="9" cy="11" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="23" cy="11" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="16" cy="17" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M3 25c0-3 2.6-5 6-5M29 25c0-3-2.6-5-6-5M10 25c0-3 2.6-5 6-5s6 2 6 5"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-members" viewBox="0 0 32 32">
+      <circle cx="16" cy="10" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M7 26c0-5 4-8 9-8s9 3 9 8" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="icon-booking" viewBox="0 0 32 32">
+      <rect x="6" y="8" width="20" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M6 14h20M11 5v5M21 5v5M12 20l3 3 5-6" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="icon-payments" viewBox="0 0 32 32">
+      <rect x="4" y="9" width="24" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M4 14h24M8 20h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="client-1" viewBox="0 0 48 48">
+      <circle cx="18" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="30" cy="28" r="8" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="30" cy="14" r="4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="client-2" viewBox="0 0 48 48">
+      <path d="M24 6l14 8v20l-14 8-14-8V14z" fill="none" stroke="currentColor" stroke-width="3"
+            stroke-linejoin="round"/>
+      <path d="M24 16v16M17 20l14 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="client-3" viewBox="0 0 48 48">
+      <rect x="8" y="12" width="32" height="24" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M14 20h7M14 27h13M25 20h9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="client-4" viewBox="0 0 48 48">
+      <path d="M24 6l6 12 12 2-9 8 2 12-11-6-11 6 2-12-9-8 12-2z" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="client-5" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="16" fill="none" stroke="currentColor" stroke-width="3"/>
+      <path d="M24 8c6 6 6 26 0 32M8 24c6-6 26-6 32 0" fill="none" stroke="currentColor" stroke-width="3"/>
+    </symbol>
+
+    <symbol id="client-6" viewBox="0 0 48 48">
+      <circle cx="16" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+      <circle cx="32" cy="24" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+    </symbol>
+
+    <symbol id="client-7" viewBox="0 0 48 48">
+      <path d="M10 34V16l10-6 10 6v18" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M30 22l8 4v8l-8 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="social-instagram" viewBox="0 0 24 24">
+      <rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="17" cy="7" r="1.4" fill="currentColor"/>
+    </symbol>
+
+    <symbol id="social-dribbble" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M4 9c5 1 9 3 13 7M9 3.5c3 4 5 9 5 16M20 10c-6 0-11 1-15 5"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+
+    <symbol id="social-twitter" viewBox="0 0 24 24">
+      <path d="M4 18c2 1 4 1.5 6 1 5-1 8-5 8-10 1-.6 2-1.6 2.5-2.6-1 .2-2 .1-2.9-.3.9-1 1.4-2 1.4-3.1-1 .6-2 1-3.1 1.2A4.6 4.6 0 0 0 8 8c0 .3 0 .6.1.8C5.7 8.6 3.3 7.4 1.8 5.4c-1 2-.4 4.3 1.4 5.6-.8 0-1.6-.2-2.3-.6.2 2.1 1.8 3.8 3.9 4.1-.7.2-1.5.3-2.2.1.6 1.8 2.2 3 4.1 3.1-1.6 1.3-3.6 1.8-5.7 1.6"
+            fill="currentColor"/>
+    </symbol>
+
+    <symbol id="social-youtube" viewBox="0 0 24 24">
+      <rect x="2" y="6" width="20" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="Nexcent — home">
+        <svg class="logo__mark" width="35" height="24" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="logo__text">Nexcent</span>
+      </a>
+
+      <nav class="header__nav" id="menu" aria-label="Main navigation">
+        <ul class="header__list">
+          <li class="header__item"><a class="header__link header__link--active" href="#top">Home</a></li>
+          <li class="header__item"><a class="header__link" href="#features">Features</a></li>
+          <li class="header__item"><a class="header__link" href="#community">Community</a></li>
+          <li class="header__item"><a class="header__link" href="#blog">Blog</a></li>
+          <li class="header__item"><a class="header__link" href="#pricing">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary" href="#pricing">
+          Register Now
+          <svg class="btn__arrow" width="16" height="16" aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <button class="header__burger" type="button" aria-label="Open menu"
+                aria-expanded="false" aria-controls="menu">
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+          <span class="header__burger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">
+            Lessons and insights
+            <span class="hero__title-accent">from 8 years</span>
+          </h1>
+          <p class="hero__text">Where to grow your business as a photographer: site or social media?</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#features">Register</a>
+          </div>
+        </div>
+        <img class="hero__image" src="assets/img/hero.svg" width="560" height="420"
+             alt="Dashboard with metrics and a specialist holding a laptop">
+      </div>
+
+      <div class="container">
+        <div class="hero__dots" role="group" aria-label="Slide navigation">
+          <button class="hero__dot hero__dot--active" type="button" aria-label="Slide 1"></button>
+          <button class="hero__dot" type="button" aria-label="Slide 2"></button>
+          <button class="hero__dot" type="button" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Клиенты -->
+    <section class="clients" aria-labelledby="clients-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="clients-title">Our Clients</h2>
+          <p class="section-heading__subtitle">We have been working with some Fortune 500+ clients</p>
+        </div>
+
+        <ul class="clients__list">
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-1"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-2"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-3"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-4"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-5"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-6"/></svg></li>
+          <li class="clients__item"><svg class="clients__logo" width="48" height="48" role="img" aria-label="Client logo"><use href="#client-7"/></svg></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Сообщество -->
+    <section class="community" id="community" aria-labelledby="community-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="community-title">
+            Manage your entire community in a single system
+          </h2>
+          <p class="section-heading__subtitle">Who is Nexcent suitable for?</p>
+        </div>
+
+        <ul class="community__list">
+          <li class="card">
+            <div class="card__icon">
+              <svg width="32" height="32" aria-hidden="true"><use href="#icon-membership"/></svg>
+            </div>
+            <h3 class="card__title">Membership Organisations</h3>
+            <p class="card__text">Our membership management software provides full automation of
+              membership renewals and payments</p>
+          </li>
+          <li class="card">
+            <div class="card__icon">
+              <svg width="32" height="32" aria-hidden="true"><use href="#icon-association"/></svg>
+            </div>
+            <h3 class="card__title">National Associations</h3>
+            <p class="card__text">Our membership management software provides full automation of
+              membership renewals and payments</p>
+          </li>
+          <li class="card">
+            <div class="card__icon">
+              <svg width="32" height="32" aria-hidden="true"><use href="#icon-clubs"/></svg>
+            </div>
+            <h3 class="card__title">Clubs And Groups</h3>
+            <p class="card__text">Our membership management software provides full automation of
+              membership renewals and payments</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Фича: Pixelgrade -->
+    <section class="feature" id="features" aria-labelledby="feature-1-title">
+      <div class="container feature__inner">
+        <img class="feature__image" src="assets/img/feature-pixelgrade.svg" width="480" height="400"
+             alt="Specialist next to a card with performance metrics" loading="lazy">
+        <div class="feature__content">
+          <h2 class="feature__title" id="feature-1-title">The unseen of spending three years at Pixelgrade</h2>
+          <p class="feature__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet
+            justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum
+            lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium
+            auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar
+            odio.</p>
+          <div class="feature__actions">
+            <a class="btn btn--primary" href="#community">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="container stats__inner">
+        <div class="stats__content">
+          <h2 class="stats__title" id="stats-title">
+            Helping a local
+            <span class="stats__title-accent">business reinvent itself</span>
+          </h2>
+          <p class="stats__text">We reached here with our hard work and dedication</p>
+        </div>
+
+        <ul class="stats__list">
+          <li class="stats__item">
+            <svg class="stats__icon" width="48" height="48" aria-hidden="true"><use href="#icon-members"/></svg>
+            <div class="stats__info">
+              <div class="stats__value">2,245,341</div>
+              <div class="stats__label">Members</div>
+            </div>
+          </li>
+          <li class="stats__item">
+            <svg class="stats__icon" width="48" height="48" aria-hidden="true"><use href="#icon-clubs"/></svg>
+            <div class="stats__info">
+              <div class="stats__value">46,328</div>
+              <div class="stats__label">Clubs</div>
+            </div>
+          </li>
+          <li class="stats__item">
+            <svg class="stats__icon" width="48" height="48" aria-hidden="true"><use href="#icon-booking"/></svg>
+            <div class="stats__info">
+              <div class="stats__value">828,867</div>
+              <div class="stats__label">Event Bookings</div>
+            </div>
+          </li>
+          <li class="stats__item">
+            <svg class="stats__icon" width="48" height="48" aria-hidden="true"><use href="#icon-payments"/></svg>
+            <div class="stats__info">
+              <div class="stats__value">1,926,436</div>
+              <div class="stats__label">Payments</div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Фича: футер -->
+    <section class="feature" aria-labelledby="feature-2-title">
+      <div class="container feature__inner">
+        <img class="feature__image" src="assets/img/feature-footer.svg" width="480" height="400"
+             alt="Smartphone with the site interface and a specialist" loading="lazy">
+        <div class="feature__content">
+          <h2 class="feature__title" id="feature-2-title">How to design your site footer like we did</h2>
+          <p class="feature__text">Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor,
+            augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna.
+            Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus
+            vehicula leo dui, at porta nisi facilisis finibus. In euismod augue vitae nisi ultricies,
+            non aliquet urna tincidunt. Integer in nisi eget nulla commodo faucibus efficitur quis
+            massa.</p>
+          <div class="feature__actions">
+            <a class="btn btn--primary" href="#community">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзыв -->
+    <section class="testimonial" aria-labelledby="testimonial-title">
+      <div class="container testimonial__inner">
+        <img class="testimonial__image" src="assets/img/testimonial.svg" width="326" height="326"
+             alt="Logo of British Dragon Boat Racing Association" loading="lazy">
+
+        <div class="testimonial__content">
+          <h2 class="visually-hidden" id="testimonial-title">Customer testimonial</h2>
+          <blockquote class="testimonial__quote">
+            Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem duis, vestibulum
+            rutrum leo quam. Pellentesque facilisis ullamcorper nisl, in commodo nisl. Nullam ac nisi
+            sed sem eleifend bibendum. Nunc vel velit ac sapien aliquet faucibus. Sed ut fermentum
+            turpis. Donec sit amet tristique libero.
+          </blockquote>
+          <p class="testimonial__author">Tim Smith</p>
+          <p class="testimonial__company">British Dragon Boat Racing Association</p>
+
+          <div class="testimonial__footer">
+            <ul class="testimonial__logos">
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-1"/></svg></li>
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-3"/></svg></li>
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-4"/></svg></li>
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-5"/></svg></li>
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-6"/></svg></li>
+              <li><svg class="testimonial__logo" width="48" height="48" aria-hidden="true"><use href="#client-7"/></svg></li>
+            </ul>
+            <a class="testimonial__link" href="#community">
+              Meet all customers
+              <svg width="16" height="16" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блог -->
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 class="section-heading__title" id="blog-title">Caring is the new marketing</h2>
+          <p class="section-heading__subtitle">The Nexcent blog is the best place to read about the
+            latest membership insights, trends and more. See who's joining the community, read about
+            how our community are increasing their membership income and lot's more.</p>
+        </div>
+
+        <ul class="blog__list">
+          <li class="post-card">
+            <img class="post-card__image" src="assets/img/blog-1.svg" width="480" height="300"
+                 alt="Laptop on a desk" loading="lazy">
+            <div class="post-card__body">
+              <h3 class="post-card__title">Creating Streamlined Safeguarding Processes with OneRen</h3>
+              <a class="post-card__link" href="#blog">
+                Readmore
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+            </div>
+          </li>
+          <li class="post-card">
+            <img class="post-card__image" src="assets/img/blog-2.svg" width="480" height="300"
+                 alt="Analytics dashboard in a browser" loading="lazy">
+            <div class="post-card__body">
+              <h3 class="post-card__title">What are your safeguarding responsibilities and how can you manage them?</h3>
+              <a class="post-card__link" href="#blog">
+                Readmore
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+            </div>
+          </li>
+          <li class="post-card">
+            <img class="post-card__image" src="assets/img/blog-3.svg" width="480" height="300"
+                 alt="Phone with a growth chart" loading="lazy">
+            <div class="post-card__body">
+              <h3 class="post-card__title">Revamping the Membership Model with Triathlon Australia</h3>
+              <a class="post-card__link" href="#blog">
+                Readmore
+                <svg width="16" height="16" aria-hidden="true"><use href="#icon-arrow"/></svg>
+              </a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta" id="pricing" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 class="cta__title" id="cta-title">Pellentesque suscipit nibh quis euismod, ut tincidunt
+          justo dapibus sed.</h2>
+        <div class="cta__actions">
+          <a class="btn btn--primary" href="#top">Get a Demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo footer__logo" href="#top" aria-label="Nexcent — home">
+          <svg class="logo__mark" width="35" height="24" aria-hidden="true"><use href="#logo-mark"/></svg>
+          <span class="logo__text">Nexcent</span>
+        </a>
+        <p class="footer__copyright">Copyright © 2026 Nexcent ltd.<br>All rights reserved</p>
+        <ul class="footer__socials">
+          <li><a class="footer__social" href="#top" aria-label="Instagram"><svg width="16" height="16" aria-hidden="true"><use href="#social-instagram"/></svg></a></li>
+          <li><a class="footer__social" href="#top" aria-label="Dribbble"><svg width="16" height="16" aria-hidden="true"><use href="#social-dribbble"/></svg></a></li>
+          <li><a class="footer__social" href="#top" aria-label="Twitter"><svg width="16" height="16" aria-hidden="true"><use href="#social-twitter"/></svg></a></li>
+          <li><a class="footer__social" href="#top" aria-label="YouTube"><svg width="16" height="16" aria-hidden="true"><use href="#social-youtube"/></svg></a></li>
+        </ul>
+      </div>
+
+      <div class="footer__columns">
+        <div class="footer__column">
+          <h3 class="footer__heading">Company</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#top">About us</a></li>
+            <li><a class="footer__link" href="#blog">Blog</a></li>
+            <li><a class="footer__link" href="#top">Contact us</a></li>
+            <li><a class="footer__link" href="#pricing">Pricing</a></li>
+            <li><a class="footer__link" href="#top">Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__heading">Support</h3>
+          <ul class="footer__list">
+            <li><a class="footer__link" href="#top">Help center</a></li>
+            <li><a class="footer__link" href="#top">Terms of service</a></li>
+            <li><a class="footer__link" href="#top">Legal</a></li>
+            <li><a class="footer__link" href="#top">Privacy policy</a></li>
+            <li><a class="footer__link" href="#top">Status</a></li>
+          </ul>
+        </div>
+        <div class="footer__column">
+          <h3 class="footer__heading">Stay up to date</h3>
+          <form class="footer__form" id="subscribe-form" novalidate>
+            <label class="visually-hidden" for="subscribe-email">Email address</label>
+            <input class="footer__input" id="subscribe-email" name="email" type="email"
+                   placeholder="Your email address" autocomplete="email" required>
+            <button class="footer__submit" type="submit" aria-label="Subscribe">
+              <svg width="18" height="18" aria-hidden="true"><use href="#icon-arrow"/></svg>
+            </button>
+          </form>
+          <span class="footer__error" id="subscribe-error" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

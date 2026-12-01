@@ -1,0 +1,33 @@
+// ==========================================================
+//  Точка входа: собирается в css/style.css
+// ==========================================================
+
+// Абстракции (переменные и миксины) подключаются в каждом партиале,
+// здесь — только явное объявление для сборщика
+@use "abstracts/variables" as *;
+@use "abstracts/mixins" as *;
+
+// База
+@use "base/reset";
+@use "base/typography";
+
+// Каркас
+@use "layout/container";
+@use "layout/header";
+@use "layout/footer";
+
+// Компоненты
+@use "components/button";
+@use "components/logo";
+@use "components/section-heading";
+@use "components/icon";
+
+// Секции
+@use "sections/hero";
+@use "sections/clients";
+@use "sections/community";
+@use "sections/feature";
+@use "sections/stats";
+@use "sections/testimonial";
+@use "sections/blog";
+@use "sections/cta";

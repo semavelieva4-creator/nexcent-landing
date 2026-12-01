@@ -1,0 +1,70 @@
+﻿@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  РЎРѕРѕР±С‰РµСЃС‚РІРѕ (РєР°СЂС‚РѕС‡РєРё)
+// ==========================================================
+
+.community {
+  @include section-space(40px, 48px);
+}
+
+.community__list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.card {
+  padding: 24px;
+  text-align: center;
+  background-color: $color-white;
+  border-radius: $radius-md;
+  box-shadow: $shadow-card;
+  transition: transform $transition-base, box-shadow $transition-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(171, 190, 209, 0.35);
+  }
+
+  &__icon {
+    @include flex-center;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    background-color: $color-primary-light;
+    border-radius: $radius-md;
+
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  &__title {
+    font-size: $fs-h3;
+    font-weight: 700;
+    line-height: 1.25;
+    color: $color-dark;
+  }
+
+  &__text {
+    margin-top: 8px;
+    font-size: $fs-small;
+    color: $color-text;
+  }
+}
+
+@include media-down($bp-lg) {
+  .community__list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@include media-down($bp-sm) {
+  .community__list {
+    grid-template-columns: 1fr;
+  }
+}

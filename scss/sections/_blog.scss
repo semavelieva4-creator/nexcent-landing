@@ -1,0 +1,79 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Блог
+// ==========================================================
+
+.blog {
+  @include section-space(48px, 96px);
+  text-align: center;
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+    text-align: left;
+  }
+
+  @include media-down($bp-lg) {
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @include media-down($bp-sm) {
+    &__list {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.post-card {
+  display: flex;
+  flex-direction: column;
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: $radius-md;
+  }
+
+  &__body {
+    position: relative;
+    z-index: 1;
+    margin: -40px 16px 0;
+    padding: 16px;
+    text-align: center;
+    background-color: $color-white;
+    border-radius: $radius-md;
+    box-shadow: $shadow-card;
+    transition: transform $transition-base;
+  }
+
+  &:hover &__body {
+    transform: translateY(-4px);
+  }
+
+  &__title {
+    font-size: $fs-h4;
+    font-weight: 600;
+    line-height: 1.4;
+    color: $color-dark;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    font-weight: 600;
+    color: $color-primary;
+
+    &:hover {
+      color: $color-primary-hover;
+    }
+  }
+}

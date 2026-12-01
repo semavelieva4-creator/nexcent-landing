@@ -1,0 +1,25 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Логотип
+// ==========================================================
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  &__mark {
+    flex: none;
+    width: 35px;
+    height: 24px;
+  }
+
+  &__text {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: $color-dark;
+  }
+}

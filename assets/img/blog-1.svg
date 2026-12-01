@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-labelledby="blog1Title">
+  <title id="blog1Title">Ноутбук на рабочем столе</title>
+  <rect width="480" height="300" fill="#EAF4EC"/>
+  <circle cx="392" cy="74" r="46" fill="#D4EBDA"/>
+  <rect x="70" y="196" width="340" height="14" rx="7" fill="#C9DFCF"/>
+
+  <path d="M150 196l34-96h112l34 96z" fill="#FFFFFF"/>
+  <path d="M186 108h108l-8 22H194z" fill="#4CAF4F" opacity="0.15"/>
+  <rect x="170" y="188" width="144" height="8" rx="4" fill="#E0E0E0"/>
+
+  <rect x="196" y="120" width="88" height="10" rx="5" fill="#4CAF4F"/>
+  <rect x="196" y="140" width="60" height="8" rx="4" fill="#C8D2DA"/>
+  <rect x="196" y="156" width="74" height="8" rx="4" fill="#E0E0E0"/>
+
+  <rect x="330" y="150" width="46" height="42" rx="6" fill="#FFFFFF"/>
+  <path d="M338 182l8-10 8 6 10-14" stroke="#4CAF4F" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="86" y="152" width="44" height="40" rx="6" fill="#FFFFFF"/>
+  <circle cx="108" cy="172" r="10" fill="#C8E6C9"/>
+</svg>

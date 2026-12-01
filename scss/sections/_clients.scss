@@ -1,0 +1,42 @@
+﻿@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  РљР»РёРµРЅС‚С‹ (Р»РѕРіРѕС‚РёРїС‹ РєРѕРјРїР°РЅРёР№)
+// ==========================================================
+
+.clients {
+  @include section-space(40px, 48px);
+  text-align: center;
+}
+
+.clients__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-top: 32px;
+}
+
+.clients__logo {
+  width: auto;
+  height: 52px;
+  opacity: 0.75;
+  transition: opacity $transition-base;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+@include media-down($bp-md) {
+  .clients__list {
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .clients__logo {
+    height: 32px;
+  }
+}

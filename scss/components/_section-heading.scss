@@ -1,0 +1,28 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Шапка секции (заголовок + подзаголовок по центру)
+// ==========================================================
+
+.section-heading {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__title {
+    @include heading($fs-h2);
+  }
+
+  &__subtitle {
+    margin-top: 8px;
+    font-size: $fs-body;
+    color: $color-text;
+  }
+
+  @include media-down($bp-md) {
+    &__title {
+      font-size: 28px;
+    }
+  }
+}

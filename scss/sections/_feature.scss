@@ -1,0 +1,50 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Секция «фича» (картинка + текст)
+// ==========================================================
+
+.feature {
+  @include section-space(48px, 48px);
+
+  &__inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 64px;
+  }
+
+  &__image {
+    justify-self: center;
+    width: 100%;
+    max-width: 442px;
+  }
+
+  &__title {
+    @include heading($fs-h2);
+  }
+
+  &__text {
+    margin-top: 16px;
+    font-size: $fs-small;
+    color: $color-text;
+  }
+
+  &__actions {
+    margin-top: 32px;
+  }
+
+  @include media-down($bp-lg) {
+    @include section-space(32px, 32px);
+
+    &__inner {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    &__title {
+      font-size: 28px;
+    }
+  }
+}

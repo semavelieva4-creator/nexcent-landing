@@ -1,0 +1,126 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+// ==========================================================
+//  Шапка сайта
+// ==========================================================
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: $color-white;
+  transition: box-shadow $transition-base;
+
+  &--scrolled {
+    box-shadow: $shadow-header;
+  }
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 84px;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+  }
+
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+  }
+
+  &__link {
+    font-size: $fs-body;
+    color: #4d4d4d;
+    transition: color $transition-base;
+
+    &:hover,
+    &--active {
+      color: $color-primary;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__burger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border-radius: $radius-sm;
+  }
+
+  &__burger-line {
+    width: 24px;
+    height: 2px;
+    background-color: $color-dark;
+    border-radius: 1px;
+    transition: transform $transition-base, opacity $transition-base;
+  }
+
+  &__burger--open &__burger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  &__burger--open &__burger-line:nth-child(2) {
+    opacity: 0;
+  }
+
+  &__burger--open &__burger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  @include media-down($bp-lg) {
+    &__nav {
+      position: fixed;
+      top: 84px;
+      left: 0;
+      right: 0;
+      display: none;
+      padding: 24px;
+      background-color: $color-white;
+      box-shadow: $shadow-header;
+    }
+
+    &__nav--open {
+      display: block;
+    }
+
+    &__list {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    &__burger {
+      display: flex;
+    }
+
+    &__actions .btn {
+      display: none;
+    }
+  }
+
+  @include media-down($bp-sm) {
+    &__inner {
+      min-height: 68px;
+    }
+
+    &__nav {
+      top: 68px;
+    }
+  }
+}
