@@ -2,6 +2,9 @@
 
 Вёрстка макета [Responsive Landing Page Design | Agency Website UI Design (Figma Community)](https://www.figma.com/design/9hd1wZ9Ja09ztOjUuVNxvU/Responsive-Landing-Page-Design-%7C-Website-Home-Page-Design-%7C-Agency-Website-UI-Design-(Community)?node-id=0-1) на чистом HTML, CSS и SCSS.
 
+- **Демо (GitHub Pages):** https://semavelieva4-creator.github.io/nexcent-landing/
+- **Репозиторий:** https://github.com/semavelieva4-creator/nexcent-landing
+
 ![Превью лендинга](assets/img/preview.png)
 
 ## Стек
